@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Secrets et configuration locale
+.env
+
+# Editeurs et systeme
+.vscode/
+.idea/
+.DS_Store
+
+# Donnees telechargees (seules les donnees d'exemple sont versionnees)
+data/raw/
+*.parquet
